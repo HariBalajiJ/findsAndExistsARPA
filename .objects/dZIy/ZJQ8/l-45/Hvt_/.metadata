@@ -1,0 +1,14 @@
+﻿{
+  "Name": "email",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Hvt_cMgZRUOmj6SUksNHLw",
+  "Reference": "eL2eCktSg02XBk9sAoxcfg/Hvt_cMgZRUOmj6SUksNHLw",
+  "ParentRef": "eL2eCktSg02XBk9sAoxcfg/l-458CB9zkS60q1GNSpCnw",
+  "Created": "2025-08-18T07:51:36.7352734Z",
+  "Updated": "2025-08-18T07:51:36.7352734Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

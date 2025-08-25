@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zVGqkYbIHE6aldctfa4rYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" CVScreenId="74d8c58e-26fe-491b-8c51-096ee658d68a" CvTextArea="777, 546, 801, 58" CvTextArgument="220701080@rajalakshmi.edu.in" CvType="Text" DesignTimeRectangle="784, 541, 794, 60" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='STRONG' type='' class='' aaname='220701080@rajalakshmi.edu.in' check:innerText='220701080@rajalakshmi.edu.in' /&gt;" Guid="39399b9a-7cf1-4218-9edb-0f435956e49f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1109bd15dcca8d258c1439956408ba50.png" xmlns="">0L_5E6xk8O0uNWPOn9P8rvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
